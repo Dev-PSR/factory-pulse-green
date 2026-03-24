@@ -1,0 +1,12 @@
+command:
+  - "streamlit"
+  - "run"
+  - "app.py"
+  - "--server.port=8000"
+  - "--server.address=0.0.0.0"
+  - "--server.headless=true"
+env:
+  - name: DATABRICKS_WAREHOUSE_ID
+    value: "f64923fc2e647899"
+  - name: DATABRICKS_TOKEN
+    value: "SET_IN_DEPLOYMENT_ENV"
